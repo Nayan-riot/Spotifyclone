@@ -1,0 +1,50 @@
+[
+    {
+        "folder": "songs/chill",
+        "title": "Chill Songs",
+        "description": "Chill songs for you",
+        "tracks": ["Winning_speech - Copy.mp3"]
+    },
+    {
+        "folder": "songs/fev",
+        "title": "Favourite Songs",
+        "description": "All your Favourite songs in one playlist",
+        "tracks": ["wavy - Copy.mp3", "wavy.mp3"]
+    },
+    {
+        "folder": "songs/heartbreak",
+        "title": "Heartbreak Songs",
+        "description": "Songs for when you need the most",
+        "tracks": ["naal_nachna - Copy.mp3", "naal_nachna.mp3"]
+    },
+    {
+        "folder": "songs/hiphop",
+        "title": "HipHop Songs",
+        "description": "Lets rock in the dance flore",
+        "tracks": ["jigra - Copy.mp3", "jigra.mp3"]
+    },
+    {
+        "folder": "songs/indie",
+        "title": "Indie Songs",
+        "description": "Best song from all the indipendent developers",
+        "tracks": ["Winning_speech.mp3"]
+    },
+    {
+        "folder": "songs/rand",
+        "title": "Random songs",
+        "description": "Random songs from across the web",
+        "tracks": ["antidode - Copy.mp3"]
+    },
+    {
+        "folder": "songs/workout",
+        "title": "Workout Songs",
+        "description": "Lets do some Workout",
+        "tracks": ["antidode.mp3"]
+    },
+    {
+        "folder": "travel",
+        "title": "Travel Songs",
+        "description": "Lets get on the road",
+        "tracks": ["arjun_valley - Copy.mp3", "arjun_valley.mp3"]
+    }
+]
