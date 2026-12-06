@@ -42,7 +42,7 @@
         "tracks": ["antidode.mp3"]
     },
     {
-        "folder": "travel",
+        "folder": "songs/travel",
         "title": "Travel Songs",
         "description": "Lets get on the road",
         "tracks": ["arjun_valley - Copy.mp3", "arjun_valley.mp3"]
