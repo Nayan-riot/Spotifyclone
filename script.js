@@ -6,7 +6,7 @@ let currfolder;
 
 async function getsongs(folder) {
     currfolder = folder;
-    let a = await fetch(`http://127.0.0.1:5500/${folder}/`)
+    let a = await fetch(`/${folder}/`)
     let response = await a.text();
     // console.log(response)
 
@@ -71,7 +71,7 @@ function secondsToMinutesSeconds(seconds) {
 
 }
 async function displayAlbums() {
-    let a = await fetch(`http://127.0.0.1:5500/songs/`)
+    let a = await fetch(`/songs/`)
     let response = await a.text();
     // console.log(response)
     let cardContainer = document.querySelector(".card-container")
@@ -87,7 +87,7 @@ async function displayAlbums() {
             let folder = (e.href.split("songs/").slice(-1)[0])
 
             // get the meta data of the folder 
-            let a = await fetch(`http://127.0.0.1:5500/songs/${folder}/info.json`)
+            let a = await fetch(`/songs/${folder}/info.json`)
             let response = await a.json();
             cardContainer.innerHTML = cardContainer.innerHTML + `<div data-folder="${folder}" class="card">
                         <div class="play">
